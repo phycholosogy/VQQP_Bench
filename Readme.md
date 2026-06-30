@@ -641,4 +641,11 @@ The directory and structure of the files are as follows:
 |-- retrieval_service.py             # Retrieval service invoked by the pipeline
 └── eval_result.py                   # Evaluation scripts
 ```
+## License
 
+Copyright © Michigan State University. All rights reserved.
+This software is made available for non-commercial research, educational, and academic purposes. Users may download, use, and modify the software for non-commercial purposes provided that this copyright notice is retained.
+
+Commercial use, redistribution for commercial purposes, sublicensing, or incorporation into commercial products requires prior written permission from Michigan State University.
+
+For licensing inquiries, please contact MSU Technologies at ipdocs@msu.edu. Reference TEC22026-0154.
